@@ -1,0 +1,18 @@
+/* Features */
+.feature-bg {
+    @include section-padding($section-spacing-sm);
+}
+
+.feature-item {
+    width: 33.33%;
+    float: left;
+}
+
+/* .feature-item-img, 
+.feature-item-content{
+    float: left;
+} */
+
+.feature-item>div {
+    float: left;
+}
